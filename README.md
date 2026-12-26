@@ -4,7 +4,7 @@
 
 # Atepe
 
-**Developer · Creator · Always building something**
+**Vibe Coder · Product Manager · Digital Marketer**
 
 [![Website](https://img.shields.io/badge/website-Atefezrf.ir-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://atefezrf.ir)
 [![GitHub](https://img.shields.io/badge/GitHub-@atepeee-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atepeee)
@@ -19,7 +19,8 @@
 ## 👋 About me
 
 Hi, I'm **Atepe** (Atefe) — the person behind [Atefezrf.ir](https://atefezrf.ir).
-I like turning ideas into working, clean things and learning something new along the way.
+I turn ideas into working products with AI-assisted **vibe coding**, shape them as a **product manager**,
+and grow them through **digital marketing**. I speak English, Persian, Russian, and German.
 
 This repository is both my **GitHub profile** and the source of my **personal website** —
 a small home on the web for what I build, write, and share.
@@ -42,6 +43,11 @@ a small home on the web for what I build, write, and share.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Product Management](https://img.shields.io/badge/Product_Management-6C63FF?style=flat-square)
+![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-FF7A59?style=flat-square)
+![SEO](https://img.shields.io/badge/SEO-00A699?style=flat-square)
+![Deutsch](https://img.shields.io/badge/Deutsch-DDA302?style=flat-square&logo=germany&logoColor=black)
 
 ## 📂 Explore
 
