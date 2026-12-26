@@ -146,6 +146,13 @@ p { margin: 0; }
   box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent-2) 22%, transparent);
 }
 .hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); font-weight: 800; letter-spacing: -0.04em; }
+.roles {
+  margin-top: .85rem;
+  color: var(--accent-2);
+  font-size: .88rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
 .lead { max-width: 56ch; color: var(--muted); font-size: 1.08rem; margin-top: 1.2rem; }
 .quote {
   margin: 1.6rem 0 0;
@@ -244,7 +251,8 @@ p { margin: 0; }
 }
 .panel p + p { margin-top: 1rem; }
 .panel h3 { font-size: 1.05rem; margin-bottom: 1rem; }
-.about-grid, .stack-grid { display: grid; grid-template-columns: 1.35fr .85fr; gap: 1.25rem; }
+.about-grid { display: grid; grid-template-columns: 1.35fr .85fr; gap: 1.25rem; }
+.stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
 .facts dl { margin: 0; display: grid; gap: .75rem; }
 .facts dl > div { display: flex; justify-content: space-between; gap: 1rem; font-size: .9rem; border-bottom: 1px solid var(--border); padding-bottom: .6rem; }
 .facts dl > div:last-child { border: 0; padding: 0; }
@@ -307,7 +315,7 @@ p { margin: 0; }
   .hero-visual { order: -1; }
   .avatar-card { max-width: 220px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
-  .about-grid, .stack-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
 }
 @media (max-width: 480px) {
