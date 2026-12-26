@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Atepe</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('atepe-theme');
+        var theme = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    .error-page { min-height: 78vh; display: grid; place-items: center; text-align: center; padding: 4rem 0; }
+    .error-code { font-size: clamp(4rem, 14vw, 9rem); font-weight: 800; line-height: 1; letter-spacing: -0.06em; }
+    .error-page h1 { font-size: 1.5rem; margin: 1rem 0 .5rem; }
+    .error-page p { color: var(--muted); margin-bottom: 2rem; }
+    .error-page .hero-actions { justify-content: center; }
+  </style>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <main class="container error-page">
+    <div>
+      <div class="error-code gradient-text">404</div>
+      <h1>This page wandered off.</h1>
+      <p>The link may be broken or the page doesn't exist yet.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/">Back to home</a>
+        <a class="btn btn-ghost" href="https://github.com/atepeee" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
