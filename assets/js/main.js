@@ -2,6 +2,8 @@
   'use strict';
 
   const API = 'https://api.github.com/users/atepeee';
+  let loadedRepos = null;
+
   const translations = {
     en: {
       'nav.about': 'About', 'nav.work': 'Work', 'nav.stack': 'Stack', 'nav.contact': 'Contact',
@@ -18,16 +20,16 @@
       'about.p2': 'This site is my personal home on the internet — a place for my projects, notes, and everything I\'m working on next.',
       'about.factsTitle': 'Quick facts', 'about.factName': 'Name', 'about.factHandle': 'GitHub',
       'about.factSite': 'Website', 'about.factFocus': 'Focus',
-      'about.factFocusValue': 'Web development &amp; design',
+      'about.factFocusValue': 'Web development & design',
       'work.title': 'Selected work', 'work.allRepos': 'All repositories ↗',
       'work.fallback': 'My GitHub profile and personal website at Atefezrf.ir.',
       'work.viewRepo': 'View repository ↗',
-      'stack.title': 'Stack &amp; tools', 'stack.frontend': 'Frontend', 'stack.other': 'Other &amp; workflow',
+      'stack.title': 'Stack & tools', 'stack.frontend': 'Frontend', 'stack.other': 'Other & workflow',
       'contact.title': "Let's connect",
       'contact.heading': 'Have an idea or just want to say hello?',
       'contact.text': 'The easiest way to reach me is through GitHub. Drop a note, open an issue, or follow along with what I\'m building.',
       'contact.homeBtn': 'Back to home',
-      'footer.made': 'Made with HTML, CSS &amp; JavaScript.'
+      'footer.made': 'Made with HTML, CSS & JavaScript.'
     },
     fa: {
       'nav.about': 'درباره من', 'nav.work': 'پروژه‌ها', 'nav.stack': 'مهارت‌ها', 'nav.contact': 'ارتباط',
@@ -99,12 +101,12 @@
     html.lang = lang;
     html.dir = lang === 'fa' ? 'rtl' : 'ltr';
     document.title = lang === 'fa' ? 'عاطفه — Atefezrf.ir' : lang === 'ru' ? 'Атепе — Atefezrf.ir' : 'Atepe — Atefezrf.ir';
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const value = dict[el.dataset.i18n];
-      if (value !== undefined) {
-        if (value.includes('<')) el.innerHTML = value;
-        else el.textContent = value;
-      }
+    document.querySelectorAll('[data-i18n], [data-i18n-html]').forEach((el) => {
+      const key = el.dataset.i18n || el.dataset.i18nHtml;
+      const value = dict[key];
+      if (value === undefined) return;
+      if (el.dataset.i18nHtml !== undefined) el.innerHTML = value;
+      else el.textContent = value;
     });
     document.querySelectorAll('.lang-btn').forEach((btn) => {
       btn.classList.toggle('is-active', btn.dataset.lang === lang);
@@ -126,8 +128,6 @@
   function escapeHtml(value) {
     return String(value || '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
-
-  let loadedRepos = null;
 
   function renderRepos(repos) {
     const dict = translations[html.lang] || translations.en;
