@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/website-Atefezrf.ir-6C63FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://atefezrf.ir)
 [![GitHub](https://img.shields.io/badge/GitHub-@atepeee-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atepeee)
+[![Deploy to GitHub Pages](https://github.com/atepeee/Atepeee/actions/workflows/deploy.yml/badge.svg)](https://github.com/atepeee/Atepeee/actions/workflows/deploy.yml)
 
 > «Столько ещё надо сделать, а времени осталось так мало!»
 >
